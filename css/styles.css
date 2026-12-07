@@ -1610,17 +1610,27 @@ body.lightbox-open {
   font-weight: 600;
 }
 
-.signup-form-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  align-items: stretch;
+.signup-form-fields {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+  max-width: 36rem;
+  margin: 0 0 1.25rem;
 }
 
-.signup-form input[type="email"] {
-  flex: 1 1 16rem;
+@media (min-width: 560px) {
+  .signup-form-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .signup-form-field:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.signup-form-field input {
+  width: 100%;
   min-width: 0;
-  max-width: 26rem;
   padding: 0.7rem 0.9rem;
   border: 1px solid var(--line);
   border-radius: 0.35rem;
@@ -1629,7 +1639,7 @@ body.lightbox-open {
   font: inherit;
 }
 
-.signup-form input[type="email"]:focus-visible {
+.signup-form-field input:focus-visible {
   outline: 3px solid var(--amber-border);
   outline-offset: 2px;
 }

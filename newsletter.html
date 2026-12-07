@@ -79,12 +79,22 @@
         <h2>Sign up for Gaslight Greetings</h2>
         <p>News on auditions, tickets, Page to Stage courses, and more, delivered to your inbox.</p>
         <form class="signup-form" action="https://gaslighttheatreproductions.us7.list-manage.com/subscribe/post?u=dd224ba5efa068c764a70b7fd&amp;id=49dee09b60" method="post" target="_blank" rel="noopener noreferrer">
-          <label for="newsletter-email">Email address</label>
-          <div class="signup-form-row">
-            <input type="email" name="EMAIL" id="newsletter-email" placeholder="Your email address" autocomplete="email" required>
-            <div class="signup-form-trap" aria-hidden="true"><input type="text" name="b_dd224ba5efa068c764a70b7fd_49dee09b60" tabindex="-1" value="" autocomplete="off"></div>
-            <button class="btn" type="submit">Subscribe</button>
+          <div class="signup-form-fields">
+            <div class="signup-form-field">
+              <label for="newsletter-fname">First name</label>
+              <input type="text" name="FNAME" id="newsletter-fname" autocomplete="given-name" required>
+            </div>
+            <div class="signup-form-field">
+              <label for="newsletter-lname">Last name</label>
+              <input type="text" name="LNAME" id="newsletter-lname" autocomplete="family-name">
+            </div>
+            <div class="signup-form-field">
+              <label for="newsletter-email">Email address</label>
+              <input type="email" name="EMAIL" id="newsletter-email" autocomplete="email" required>
+            </div>
           </div>
+          <div class="signup-form-trap" aria-hidden="true"><input type="text" name="b_dd224ba5efa068c764a70b7fd_49dee09b60" tabindex="-1" value="" autocomplete="off"></div>
+          <button class="btn" type="submit">Subscribe</button>
         </form>
         <h2>Recent issues</h2>
         <ul class="newsletter-list">
