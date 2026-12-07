@@ -1455,6 +1455,7 @@ body.lightbox-open {
 .home-contest,
 .home-press,
 .home-newsletter,
+.home-instagram,
 .home-gallery {
   margin: 0;
   padding: 3.5rem 1.25rem;
@@ -1464,6 +1465,7 @@ body.lightbox-open {
 .home-contest > *,
 .home-press > *,
 .home-newsletter > *,
+.home-instagram > *,
 .home-gallery > * {
   max-width: calc(var(--max) + 4rem);
   margin-left: auto;
@@ -1492,9 +1494,18 @@ body.lightbox-open {
   background: var(--cream);
 }
 
+.home-instagram {
+  background: var(--cream);
+}
+
+.home-instagram .section-icon + h2 {
+  margin-bottom: 1.5rem;
+}
+
 .home-contest h2,
 .home-press h2,
-.home-newsletter h2 {
+.home-newsletter h2,
+.home-instagram h2 {
   margin: 0 auto 1rem;
 }
 
@@ -1507,7 +1518,8 @@ body.lightbox-open {
 
 .home-contest .cta-row,
 .home-press .cta-row,
-.home-newsletter .cta-row {
+.home-newsletter .cta-row,
+.home-instagram .cta-row {
   justify-content: center;
 }
 
