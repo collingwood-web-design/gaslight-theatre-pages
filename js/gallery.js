@@ -1,6 +1,7 @@
 (function () {
   var galleries = document.querySelectorAll(".photo-gallery");
-  if (!galleries.length) return;
+  var lightboxGroups = document.querySelectorAll("[data-lightbox-group]");
+  if (!galleries.length && !lightboxGroups.length) return;
 
   var lightbox = document.createElement("div");
   lightbox.className = "lightbox";
@@ -58,6 +59,16 @@
     if (event.key === "Escape") closeLightbox();
     if (event.key === "ArrowLeft") stepLightbox(-1);
     if (event.key === "ArrowRight") stepLightbox(1);
+  });
+
+  lightboxGroups.forEach(function (group) {
+    var items = Array.prototype.slice.call(group.querySelectorAll("[data-lightbox-item]"));
+    items.forEach(function (item, index) {
+      item.addEventListener("click", function (event) {
+        event.preventDefault();
+        openLightbox(items, index);
+      });
+    });
   });
 
   galleries.forEach(function (gallery) {
