@@ -787,6 +787,24 @@ main {
   letter-spacing: 0.03em;
 }
 
+.sponsor-thanks-grid {
+  display: grid;
+  gap: 1.75rem 2.5rem;
+  margin: 1.25rem 0 2rem;
+}
+
+@media (min-width: 720px) {
+  .sponsor-thanks-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.sponsor-thanks-main h3:first-child,
+.sponsor-thanks-side h3:first-child {
+  margin-top: 0;
+}
+
 .level-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
