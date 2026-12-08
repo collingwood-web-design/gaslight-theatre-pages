@@ -1497,6 +1497,7 @@ body.lightbox-open {
 }
 
 .home-contest,
+.home-intro,
 .home-press,
 .home-newsletter,
 .home-instagram,
@@ -1506,6 +1507,7 @@ body.lightbox-open {
   text-align: center;
 }
 
+.home-intro > *,
 .home-contest > *,
 .home-press > *,
 .home-newsletter > *,
@@ -1514,6 +1516,23 @@ body.lightbox-open {
   max-width: calc(var(--max) + 4rem);
   margin-left: auto;
   margin-right: auto;
+}
+
+.home-intro {
+  background: var(--paper-deep);
+}
+
+.home-intro h2 {
+  margin: 0 auto 1rem;
+}
+
+.home-intro > p {
+  margin: 0 auto 0.9rem;
+  max-width: 40rem;
+}
+
+.home-intro .cta-row {
+  justify-content: center;
 }
 
 .home-contest > p,
