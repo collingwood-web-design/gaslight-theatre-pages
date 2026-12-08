@@ -898,6 +898,10 @@ main {
     gap: 1.35rem;
     align-items: start;
   }
+
+  .team-bio:not(:has(img)) {
+    grid-template-columns: 1fr;
+  }
 }
 
 .team-bio img {
