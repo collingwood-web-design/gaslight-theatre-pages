@@ -1,12 +1,16 @@
 (function () {
   var KEY = "gaslight-cookie-consent";
+  var forceShow =
+    /(?:\?|&)show-cookies=1(?:&|$)/.test(location.search) ||
+    location.hash === "#cookies";
+
   var stored = null;
   try {
     stored = localStorage.getItem(KEY);
   } catch (e) {
-    return;
+    stored = null;
   }
-  if (stored) return;
+  if (stored && !forceShow) return;
 
   var banner = document.createElement("div");
   banner.className = "cookie-consent";
@@ -42,6 +46,8 @@
 
   document.body.appendChild(banner);
   window.requestAnimationFrame(function () {
-    banner.classList.add("is-visible");
+    window.requestAnimationFrame(function () {
+      banner.classList.add("is-visible");
+    });
   });
 })();

@@ -2136,7 +2136,7 @@ blockquote cite {
   left: 1rem;
   right: auto;
   bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
-  z-index: 200;
+  z-index: 9999;
   width: min(23.5rem, calc(100vw - 2rem));
   opacity: 0;
   transform: translateY(1.15rem);
