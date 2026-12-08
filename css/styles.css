@@ -1962,3 +1962,35 @@ blockquote cite {
 .footer-bottom a {
   color: inherit;
 }
+
+/* ---------- 404 ---------- */
+
+.page-404 .error-hero .lede {
+  margin-bottom: 0;
+}
+
+.page-404 .error-hero .cta-row {
+  margin-top: 1.5rem;
+}
+
+.page-404 .error-link-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+}
+
+.page-404 .error-link-list li {
+  margin: 0;
+}
+
+.page-404 .error-link-list a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-404 .error-link-list a:hover {
+  text-decoration: underline;
+}
