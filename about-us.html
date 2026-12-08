@@ -77,17 +77,17 @@
     </div>
   </header>
   <main id="main">
-    <header class="page-hero">
-      <p class="eyebrow">Who we are</p>
-      <h1>About Us</h1>
-      <p class="lede lede-full">Gaslight Community Theatre Productions is a not-for-profit amateur theatre enterprise that got its start in 2010 with The Gaslight Tour.</p>
-      <div class="page-hero-media">
-        <img src="https://media.cwd-cdn.com/gaslight-theatre/images/about-us-hero.jpg" alt="Gaslight Community Theatre Productions">
+    <section class="home-hero home-hero--page" aria-labelledby="about-heading">
+      <div class="home-hero-media" data-home-hero>
+        <img class="home-hero-slide is-active" src="https://media.cwd-cdn.com/gaslight-theatre/images/about-us-hero.jpg" alt="Gaslight Community Theatre Productions" width="1717" height="916" fetchpriority="high">
+        <img class="home-hero-slide" src="https://media.cwd-cdn.com/gaslight-theatre/images/about-us-tour.jpg" alt="The Gaslight Tour" width="1254" height="1254">
       </div>
-      <div class="page-hero-media">
-        <img src="https://media.cwd-cdn.com/gaslight-theatre/images/about-us-tour.jpg" alt="The Gaslight Tour">
+      <div class="home-hero-text">
+        <p class="eyebrow">Who we are</p>
+        <h1 id="about-heading">About Us</h1>
+        <p class="lede">Gaslight Community Theatre Productions is a not-for-profit amateur theatre enterprise that got its start in 2010 with The Gaslight Tour.</p>
       </div>
-    </header>
+    </section>
     <div class="content-wrap">
       <article class="content-panel prose">
         <h2>What we do</h2>
@@ -184,5 +184,6 @@
     </div>
   </footer>
   <script src="js/nav.js" defer></script>
+  <script src="js/home-hero.js" defer></script>
 </body>
 </html>
