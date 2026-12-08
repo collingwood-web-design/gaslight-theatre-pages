@@ -1470,6 +1470,28 @@ body.lightbox-open {
   }
 }
 
+.home-hero--page .home-hero-media img {
+  object-position: center 35%;
+}
+
+.home-hero--page .home-hero-text {
+  max-width: 40rem;
+}
+
+.home-hero--page .lede {
+  max-width: 38rem;
+}
+
+@media (min-width: 720px) {
+  .home-hero--page .home-hero-media img {
+    object-position: center 40%;
+  }
+
+  .home-hero--page .lede {
+    font-size: 1.15rem;
+  }
+}
+
 .home-contest,
 .home-press,
 .home-newsletter,
