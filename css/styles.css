@@ -1510,7 +1510,6 @@ body.lightbox-open {
 .home-intro > *,
 .home-contest > *,
 .home-press > *,
-.home-newsletter > *,
 .home-instagram > *,
 .home-gallery > * {
   max-width: calc(var(--max) + 4rem);
@@ -1554,7 +1553,21 @@ body.lightbox-open {
 }
 
 .home-newsletter {
-  background: var(--cream);
+  background: var(--paper-deep);
+}
+
+.home-newsletter-card {
+  width: min(100%, 40rem);
+  margin: 0 auto;
+  padding: clamp(1.75rem, 4vw, 2.5rem) clamp(1.25rem, 3vw, 2rem);
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.home-newsletter-card > * {
+  max-width: none;
 }
 
 .home-instagram {
